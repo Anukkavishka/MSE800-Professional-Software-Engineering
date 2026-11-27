@@ -58,7 +58,7 @@ class GreetingStringManipulator:
         if find_space_index != -1:
             self.first_name, self.last_name = user_input.split(" ")
 
-    def greet_with_find(self):
+    def greet_with_split(self):
         full_name = f"{self.first_name.capitalize()} {self.last_name.capitalize()}"
         return f"Hello, {full_name}!"
 
@@ -72,5 +72,5 @@ class GreetingStringManipulator:
 
 
 manipulator = GreetingStringManipulator(user_input)
-print(manipulator.greet_with_find())
+print(manipulator.greet_with_split())
 print(manipulator.greeting_with_string_slicing())

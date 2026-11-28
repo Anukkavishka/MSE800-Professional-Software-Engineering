@@ -74,3 +74,6 @@ class GreetingStringManipulator:
 manipulator = GreetingStringManipulator(user_input)
 print(manipulator.greet_with_split())
 print(manipulator.greeting_with_string_slicing())
+
+# look into more templated string formatting, like passing values based on indexes
+#https://docs.python.org/3.6/library/string.html#formatspec

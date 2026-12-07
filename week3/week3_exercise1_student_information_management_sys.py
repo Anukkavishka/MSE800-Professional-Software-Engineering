@@ -15,12 +15,7 @@ def execute_command(query):
     cursor = connection.cursor()
     cursor.execute(query)
     connection.commit()
-    try:
-        result = cursor.fetchall()
-    except mysql.connector.errors.InterfaceError:
-        result = None
     connection.close()
-    return result
 
 
 def execute_select_query(query):

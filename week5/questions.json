@@ -1,0 +1,16 @@
+[
+  {"level": "easy", "prompt": "What is the capital of New Zealand?", "answer": "Wellington"},
+  {"level": "easy", "prompt": "What is 2 + 2?", "answer": "4"},
+  {"level": "easy", "prompt": "What is the largest planet?", "answer": "Jupiter"},
+  {"level": "easy", "prompt": "What is the boiling point of water?", "answer": "100C"},
+  {"level": "easy", "prompt": "What is the chemical symbol for water?", "answer": "H2O"},
+  
+  {"level": "intermediate", "prompt": "What is the capital of Netherlands?", "answer": "Amsterdam"},
+  {"level": "intermediate", "prompt": "What is the capital of Switzerland?", "answer": "Bern"},
+  {"level": "intermediate", "prompt": "What is the capital of Austria?", "answer": "Vienna"},
+  {"level": "intermediate", "prompt": "What is the capital of Greece?", "answer": "Athens"},
+  {"level": "intermediate", "prompt": "What is the capital of Norway?", "answer": "Oslo"}
+  
+
+  
+]
